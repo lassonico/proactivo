@@ -1,0 +1,163 @@
+
+// import os
+// output_dir = "/mnt/agents/output/proactivo"
+
+// js_content = '''/**
+//  * Proactivo Soluciones Financieras — Página Nosotros — Scripts
+//  * Interactividad: navegación móvil, scroll reveal, contadores animados
+//  */
+
+console.log("escript cargado");
+
+(function () {
+  'use strict';
+
+  /* ═══════════════════════════════════════════════
+     1. Navegación móvil (hamburger toggle)
+     ═══════════════════════════════════════════════ */
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', () => {
+      const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!isExpanded));
+      navLinks.classList.toggle('active');
+
+      const bars = navToggle.querySelectorAll('span');
+      if (!isExpanded) {
+        bars[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+        bars[1].style.opacity = '0';
+        bars[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+      } else {
+        bars[0].style.transform = 'none';
+        bars[1].style.opacity = '1';
+        bars[2].style.transform = 'none';
+      }
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navLinks.classList.remove('active');
+        const bars = navToggle.querySelectorAll('span');
+        bars[0].style.transform = 'none';
+        bars[1].style.opacity = '1';
+        bars[2].style.transform = 'none';
+      });
+    });
+  }
+
+  /* ═══════════════════════════════════════════════
+     2. Scroll Reveal (Intersection Observer)
+     ═══════════════════════════════════════════════ */
+  const revealElements = document.querySelectorAll(
+    '.timeline-item, .valor-card, .mision-card, .equipo-card, .section-heading'
+  );
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const parent = entry.target.parentElement;
+        const siblings = parent ? Array.from(parent.children) : [];
+        const delayIndex = siblings.indexOf(entry.target);
+        const delayClass = delayIndex >= 0 ? `reveal-delay-${Math.min(delayIndex + 1, 4)}` : '';
+
+        entry.target.classList.add('reveal', delayClass);
+        void entry.target.offsetWidth;
+        entry.target.classList.add('visible');
+
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -40px 0px'
+  });
+
+  revealElements.forEach(el => revealObserver.observe(el));
+
+  /* ═══════════════════════════════════════════════
+     3. Contadores animados (Hero Stats)
+     ═══════════════════════════════════════════════ */
+  const statNumbers = document.querySelectorAll('.hns-number[data-count]');
+
+  const countObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.getAttribute('data-count'), 10);
+        const duration = 2000;
+        const startTime = performance.now();
+
+        function updateCounter(currentTime) {
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.floor(eased * target);
+          el.textContent = current.toLocaleString('es-CO');
+
+          if (progress < 1) {
+            requestAnimationFrame(updateCounter);
+          }
+        }
+
+        requestAnimationFrame(updateCounter);
+        countObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  statNumbers.forEach(el => countObserver.observe(el));
+
+  /* ═══════════════════════════════════════════════
+     4. Navbar scroll effect
+     ═══════════════════════════════════════════════ */
+  const navbar = document.getElementById('navbar');
+
+  function handleScroll() {
+    const currentScroll = window.pageYOffset;
+    if (currentScroll > 10) {
+      navbar.style.boxShadow = '0 1px 0 rgba(0,0,0,0.05)';
+    } else {
+      navbar.style.boxShadow = 'none';
+    }
+  }
+
+  window.addEventListener('scroll', handleScroll, { passive: true });
+  handleScroll();
+
+  /* ═══════════════════════════════════════════════
+     5. Smooth scroll para anchors
+     ═══════════════════════════════════════════════ */
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const href = this.getAttribute('href');
+      if (href === '#') return;
+
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        const navHeight = navbar ? navbar.offsetHeight : 64;
+        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+
+        window.scrollTo({
+          top: targetPosition,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+
+})();
+// '''
+
+// with open(f"{output_dir}/scripts-nosotros.js", "w", encoding="utf-8") as f:
+//     f.write(js_content)
+
+// # List all files
+// print("📁 Archivos en /mnt/agents/output/proactivo/:")
+// for fname in sorted(os.listdir(output_dir)):
+//     size = os.path.getsize(os.path.join(output_dir, fname))
+//     print(f"   • {fname} ({size:,} bytes)")
+

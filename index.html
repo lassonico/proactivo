@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proactivo Soluciones Financieras — Crédito para Pensionados Colombia</title>
+  <link rel="icon" type="image/png" href="./img/Flor.png">
+  <meta name="description" content="Crédito para pensionados de todos los fondos de pensión en Colombia. Con o sin reportes negativos. Sin papeleo, sin codeudores, sin comisiones. Desde la comodidad de casa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+      <a href="#" class="logo-group">
+          <div class="logo-icon" aria-hidden="true">
+          <img src="./img/Flor.png" style="width: 30px; height: auto;" >
+      </div>
+      <div class="logo-text">Proactivo <span>Soluciones Financieras</span></div>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#beneficios" class="nav-link">Beneficios</a>
+      <a href="#simulador" class="nav-link">Simulador</a>
+      <a href="#como-funciona" class="nav-link">Cómo Funciona</a>
+      <a href="#requisitos" class="nav-link">Requisitos</a>
+      <a href="#testimonios" class="nav-link">Testimonios</a>
+      <a href="#contacto" class="nav-cta">Solicitar Crédito</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="dot" aria-hidden="true"></span>
+      Aprobación en 24 horas hábiles
+    </div>
+    <h1 class="hero-title">
+      Crédito para pensionados<br>
+      <span class="accent">sin complicaciones</span>
+    </h1>
+    <p class="hero-subtitle">
+      Ofrecemos crédito para pensionados de todos los fondos de pensión en Colombia.
+      Con o sin reportes negativos en centrales de riesgo. Por descuento de nómina pensional,
+      sin papeleo, sin codeudores y sin comisiones ni anticipos.
+    </p>
+    <div class="hero-ctas">
+      <a href="#simulador" class="btn-primary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2z"/></svg>
+        Simular mi Crédito
+      </a>
+      <a href="#como-funciona" class="btn-secondary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        Ver Cómo Funciona
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-number" data-count="5000" data-suffix="+">0</div>
+        <div class="stat-label">Pensionados beneficiados</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">24<span>h</span></div>
+        <div class="stat-label">Tiempo de respuesta</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100<span>%</span></div>
+        <div class="stat-label">Fondos de pensión</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST STRIP ===== -->
+<section class="trust-strip" aria-label="Fondos de pensión aliados">
+  <div class="trust-inner">
+    <div class="trust-label">Trabajamos con todos los fondos de pensión</div>
+    <div class="trust-logos">
+     <div class="trust-track">   
+      <div class="trust-logo-item">
+        <img src="./img/colpensiones.svg" style="width: 100px; height:auto; object-fit: contain;" class="img-logos" />
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Colpensiones</text></svg> -->
+        <!-- <span>Colpensiones</span> -->
+      </div>
+      <div class="trust-logo-item">
+        <img src="./img/porvenir.png" class="img-logos" />
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Porvenir</text></svg> -->
+        <!-- <span>Porvenir</span> -->
+      </div>
+      <div class="trust-logo-item">
+        <img src="./img/Colfondos.svg" class="img-logos" />
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Colfondos</text></svg> -->
+        <!-- <span>Colfondos</span> -->
+      </div>
+      <div class="trust-logo-item">
+        <img src="./img/Proteccion.svg" class="img-logos" />
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Protección</text></svg> -->
+        <!-- <span>Protección</span> -->
+      </div>
+      <div class="trust-logo-item">
+        <img src="./img/skandia.png" class="img-logos"/>
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Old Mutual</text></svg> -->
+        <!-- <span>Old Mutual</span> -->
+      </div>
+      <div class="trust-logo-item">
+        <img src="./img/casur.png" class="img-logos"/>
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Old Mutual</text></svg> -->
+        <!-- <span>Old Mutual</span> -->
+      </div>
+      <div class="trust-logo-item">
+        <img src="./img/fopep.png" class="img-logos"/>
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Old Mutual</text></svg> -->
+        <!-- <span>Old Mutual</span> -->
+      </div>
+      <div class="trust-logo-item">
+        <img src="./img/ferrocarriles.svg" class="img-logos"/>
+        <!-- <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><text x="24" y="28" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Old Mutual</text></svg> -->
+        <!-- <span>Old Mutual</span> -->
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SIMULADOR DE CRÉDITO ===== -->
+<section class="section simulator-section" id="simulador">
+  <div class="section-inner">
+    <div class="section-heading">
+      <div class="eyebrow">Simulador</div>
+      <h2 class="section-title">
+        Calcule su <span class="accent">cuota mensual</span>
+      </h2>
+      <p class="section-desc">
+        Conozca de inmediato el valor de su cuota. Tasas desde 1.4% NMMV para pensionados sin reportes negativos, y 1.9% NMMV para quienes tienen reportes en centrales de riesgo. Plazo máximo 180 meses.
+      </p>
+    </div>
+    <div class="simulator-grid">
+      <!-- Panel de controles -->
+      <div class="simulator-controls">
+        <div class="simulator-card">
+          <h3 class="simulator-card-title">Datos de su crédito</h3>
+          
+          <!-- Monto -->
+          <div class="control-group">
+            <label for="simMonto" class="control-label">
+              <span>Monto del crédito</span>
+              <span class="control-value" id="montoValue">$5.000.000</span>
+            </label>
+            <input 
+              type="range" 
+              id="simMonto" 
+              class="control-range" 
+              min="1000000" 
+              max="50000000" 
+              step="500000" 
+              value="5000000"
+            >
+            <div class="range-labels">
+              <span>$1M</span>
+              <span>$150M</span>
+            </div>
+          </div>
+
+          <!-- Plazo -->
+          <div class="control-group">
+            <label for="simPlazo" class="control-label">
+              <span>Plazo en meses</span>
+              <span class="control-value" id="plazoValue">60 meses</span>
+            </label>
+            <input 
+              type="range" 
+              id="simPlazo" 
+              class="control-range" 
+              min="12" 
+              max="180" 
+              step="6" 
+              value="60"
+            >
+            <div class="range-labels">
+              <span>12</span>
+              <span>180</span>
+            </div>
+          </div>
+
+          <!-- Tasa -->
+          <div class="control-group">
+            <label class="control-label">
+              <span>Situación en centrales de riesgo</span>
+            </label>
+            <div class="tasa-options">
+              <label class="tasa-option">
+                <input type="radio" name="tasa" value="1.4" checked>
+                <span class="tasa-option-card">
+                  <span class="tasa-option-title">Sin reportes negativos</span>
+                  <span class="tasa-option-rate">1.4% <small>NMMV</small></span>
+                </span>
+              </label>
+              <label class="tasa-option">
+                <input type="radio" name="tasa" value="1.9">
+                <span class="tasa-option-card">
+                  <span class="tasa-option-title">Con reportes negativos</span>
+                  <span class="tasa-option-rate">1.9% <small>NMMV</small></span>
+                </span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel de resultados -->
+      <div class="simulator-results">
+        <div class="results-card">
+          <div class="results-header">
+            <h3 class="results-title">Resumen de su crédito</h3>
+            <span class="results-badge" id="tasaBadge">1.4% NMMV</span>
+          </div>
+
+          <div class="results-main">
+            <div class="result-highlight">
+              <span class="result-label">Cuota mensual estimada</span>
+              <span class="result-value" id="cuotaMensual">$0</span>
+            </div>
+          </div>
+
+          <div class="results-details">
+            <div class="result-row">
+              <span class="result-row-label">Monto solicitado</span>
+              <span class="result-row-value" id="resMonto">$5.000.000</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Plazo</span>
+              <span class="result-row-value" id="resPlazo">60 meses</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Tasa de interés (NMMV)</span>
+              <span class="result-row-value" id="resTasa">1.4%</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Total intereses pagados</span>
+              <span class="result-row-value" id="resIntereses">$0</span>
+            </div>
+            <div class="result-row result-row-total">
+              <span class="result-row-label">Total a pagar</span>
+              <span class="result-row-value" id="resTotal">$0</span>
+            </div>
+          </div>
+
+          <div class="results-cta">
+            <a href="#contacto" class="btn-primary btn-full">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Solicitar este crédito
+            </a>
+            <p class="results-disclaimer">
+              Los valores son estimados y pueden variar según evaluación crediticia. 
+              La tasa final se confirmará al momento de la aprobación.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabla de amortización -->
+    <div class="amortization-section" id="amortizacionSection">
+      <div class="amortization-header">
+        <h3 class="amortization-title">Tabla de amortización</h3>
+        <button class="btn-toggle-table" id="btnToggleTable" aria-expanded="false">
+          <span>Ver tabla</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="amortization-table-wrapper" id="amortizationWrapper">
+        <div class="amortization-table-container">
+          <table class="amortization-table" id="amortizationTable">
+            <thead>
+              <tr>
+                <th>Cuota</th>
+                <th>Saldo inicial</th>
+                <th>Interés</th>
+                <th>Capital</th>
+                <th>Cuota</th>
+                <th>Saldo final</th>
+              </tr>
+            </thead>
+            <tbody id="amortizationBody">
+              <!-- Se llena dinámicamente -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BENEFITS ===== -->
+<section class="section benefits-section" id="beneficios">
+  <div class="section-inner">
+    <div class="section-heading">
+      <div class="eyebrow">Beneficios</div>
+      <h2 class="section-title">
+        ¿Por qué elegir <span class="accent">Proactivo</span>?
+      </h2>
+      <p class="section-desc">
+        Diseñamos nuestro servicio pensando en la tranquilidad del pensionado colombiano.
+      </p>
+    </div>
+    <div class="benefits-grid">
+      <article class="benefit-card">
+        <div class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3 class="benefit-title">Sin papeleo excesivo</h3>
+        <p class="benefit-desc">Olvídese de largos trámites y documentación interminable. Solo necesitamos lo esencial.</p>
+      </article>
+      <article class="benefit-card">
+        <div class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="benefit-title">Sin codeudores</h3>
+        <p class="benefit-desc">No necesita buscar a nadie que respalde su solicitud. Usted es suficiente garantía.</p>
+      </article>
+      <article class="benefit-card">
+        <div class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3 class="benefit-title">Sin comisiones ni anticipos</h3>
+        <p class="benefit-desc">No cobramos por adelantado. Sin costos ocultos, sin sorpresas desagradables.</p>
+      </article>
+      <article class="benefit-card">
+        <div class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3 class="benefit-title">Con o sin reportes negativos</h3>
+        <p class="benefit-desc">Aceptamos pensionados con reportes en centrales de riesgo. Todos merecen una oportunidad.</p>
+      </article>
+      <article class="benefit-card">
+        <div class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3 class="benefit-title">Desde la comodidad de casa</h3>
+        <p class="benefit-desc">Gestione todo desde su hogar. No necesita desplazarse ni hacer filas.</p>
+      </article>
+      <article class="benefit-card">
+        <div class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3 class="benefit-title">Respuesta en 24 horas</h3>
+        <p class="benefit-desc">Le damos respuesta a su solicitud en máximo 24 horas hábiles. Rápido y eficiente.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="section how-section" id="como-funciona">
+  <div class="section-inner">
+    <div class="section-heading">
+      <div class="eyebrow">Proceso</div>
+      <h2 class="section-title">
+        Así de <span class="accent">fácil</span> es obtener su crédito
+      </h2>
+      <p class="section-desc">
+        Solo 4 pasos sencillos para acceder al crédito que necesita.
+      </p>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card">
+        <div class="step-number">1</div>
+        <h3 class="step-title">Solicitud en línea</h3>
+        <p class="step-desc">Complete el formulario de solicitud desde su celular o computador en minutos.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-number">2</div>
+        <h3 class="step-title">Verificación</h3>
+        <p class="step-desc">Validamos su información con el fondo de pensión y centrales de riesgo.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-number">3</div>
+        <h3 class="step-title">Aprobación</h3>
+        <p class="step-desc">Reciba la respuesta de aprobación en máximo 24 horas hábiles.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-number">4</div>
+        <h3 class="step-title">Desembolso</h3>
+        <p class="step-desc">El dinero se consigna directamente en su cuenta bancaria. ¡Listo!</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REQUIREMENTS ===== -->
+<section class="section reqs-section" id="requisitos">
+  <div class="section-inner">
+    <div class="section-heading">
+      <div class="eyebrow">Requisitos</div>
+      <h2 class="section-title">
+        Lo que <span class="accent">necesita</span> para aplicar
+      </h2>
+      <p class="section-desc">
+        Requisitos mínimos y claros. Sin letra pequeña.
+      </p>
+    </div>
+    <div class="reqs-grid">
+      <div class="reqs-list">
+        <div class="req-item">
+          <div class="req-check" aria-hidden="true">✓</div>
+          <div class="req-text">
+            Ser pensionado de cualquier fondo de pensión en Colombia
+            <small>Colpensiones, Porvenir, Colfondos, Protección, Old Mutual o cualquier otro.</small>
+          </div>
+        </div>
+        <div class="req-item">
+          <div class="req-check" aria-hidden="true">✓</div>
+          <div class="req-text">
+            Cédula de ciudadanía vigente
+            <small>Documento de identidad original y en buen estado.</small>
+          </div>
+        </div>
+        <div class="req-item">
+          <div class="req-check" aria-hidden="true">✓</div>
+          <div class="req-text">
+            Certificado de pensión o extracto de nómina
+            <small>Que acredite su condición de pensionado y el monto mensual.</small>
+          </div>
+        </div>
+        <div class="req-item">
+          <div class="req-check" aria-hidden="true">✓</div>
+          <div class="req-text">
+            Cuenta bancaria a su nombre
+            <small>Para realizar el desembolso del crédito aprobado.</small>
+          </div>
+        </div>
+        <div class="req-item">
+          <div class="req-check" aria-hidden="true">✓</div>
+          <div class="req-text">
+            Teléfono celular y correo electrónico
+            <small>Para mantenerlo informado durante todo el proceso.</small>
+          </div>
+        </div>
+      </div>
+      <div class="reqs-visual">
+        <img src="./img/Flor.png" class="flor-icon"/>
+        <h3>Todos los fondos de pensión</h3>
+        <p>Trabajamos con pensionados de Colpensiones, Porvenir, Colfondos, Protección, Old Mutual y cualquier otro fondo en Colombia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testimonials-section" id="testimonios">
+  <div class="section-inner">
+    <div class="section-heading">
+      <div class="eyebrow">Testimonios</div>
+      <h2 class="section-title">
+        Lo que dicen nuestros <span class="accent">clientes</span>
+      </h2>
+      <p class="section-desc">
+        Pensionados que ya disfrutan de la tranquilidad de contar con Proactivo.
+      </p>
+    </div>
+    <div class="testimonials-grid">
+      <article class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 de 5 estrellas">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"Nunca pensé que obtener un crédito sería tan fácil. En menos de 24 horas tenía el dinero en mi cuenta. Sin codeudores, sin complicaciones."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">JG</div>
+          <div>
+            <div class="testimonial-name">José García</div>
+            <div class="testimonial-role">Pensionado Colpensiones</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 de 5 estrellas">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"Tengo reportes negativos y en otros lugares me rechazaban. Proactivo me dio la oportunidad que necesitaba. Excelente servicio."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">MR</div>
+          <div>
+            <div class="testimonial-name">María Rodríguez</div>
+            <div class="testimonial-role">Pensionada Porvenir</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 de 5 estrellas">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"Lo mejor es que todo lo hice desde mi casa. No tuve que ir a ninguna oficina. Muy recomendado para todos los pensionados."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">CP</div>
+          <div>
+            <div class="testimonial-name">Carlos Pérez</div>
+            <div class="testimonial-role">Pensionado Colfondos</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA SECTION ===== -->
+<section class="cta-section" id="contacto">
+  <div class="cta-inner">
+    <h2 class="cta-title">
+      ¿Listo para obtener su <span class="accent">crédito</span>?
+    </h2>
+    <p class="cta-desc">
+      No espere más. Miles de pensionados ya confían en nosotros.
+      Solicite hoy y reciba respuesta en 24 horas hábiles.
+    </p>
+    <div class="cta-buttons">
+      <a href="tel:+573232858951" class="btn-light">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Llamar Ahora
+      </a>
+      <a href="https://wa.me/573115232309" class="btn-outline-light" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo-group">
+          <div class="logo-icon" aria-hidden="true">
+            <img src="./img/Flor.png" style="width: 20px; height: auto;" >
+          </div>
+          <div class="logo-text">Proactivo <span>Soluciones Financieras</span></div>
+        </a>
+        <p>Crédito para pensionados de todos los fondos de pensión en Colombia. Rápido, seguro y sin complicaciones.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <a href="#">Crédito pensional</a>
+        <a href="#">Descuento de nómina</a>
+        <a href="#">Refinanciación</a>
+        <a href="#">Asesoría financiera</a>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <a href="quienes-somos.html">Quiénes somos</a>
+        <a href="#">Preguntas frecuentes</a>
+        <a href="#">Blog</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="condiciones.html">Términos y condiciones</a>
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="politica.html">Tratamiento de datos</a>
+        <a href="#">SIC</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Proactivo Soluciones Financieras. Todos los derechos reservados. Desarrollado con 🩵 por <a class="soynico" target="_blank" href="https://soynico.netlify.app">soynico.click</a></p>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/1No865ndgG/" target="_blank" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/proactivosoluciones?igsh=d2plMWdsc3h3YWUx" target="_blank" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" aria-label="Twitter / X"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script-nosotros.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
