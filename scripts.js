@@ -134,25 +134,100 @@
   handleScroll();
 
   /* ═══════════════════════════════════════════════
-     5. Smooth scroll para anchors
+     5. Smooth scroll + URLs limpias (sin hash)
      ═══════════════════════════════════════════════ */
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-      const href = this.getAttribute('href');
-      if (href === '#') return;
+  const NAV_HEIGHT = () => (navbar ? navbar.offsetHeight : 64);
 
-      const target = document.querySelector(href);
-      if (target) {
+  const scrollToTarget = (target) => {
+    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - NAV_HEIGHT();
+    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+  };
+
+  const cleanUrl = () => {
+    try {
+      history.replaceState(null, '', location.pathname + location.search);
+    } catch (err) { /* noop */ }
+  };
+
+  const findTarget = (hash) => {
+    const id = hash.replace(/^#/, '');
+    return id ? document.getElementById(id) : null;
+  };
+
+  // Restaurar scroll al navegar entre páginas sin dejar el hash en la URL
+  const PENDING_KEY = 'proactivo-scroll';
+  let pendingTarget = null;
+  try { pendingTarget = sessionStorage.getItem(PENDING_KEY); } catch (err) { /* noop */ }
+  if (pendingTarget) {
+    try { sessionStorage.removeItem(PENDING_KEY); } catch (err) { /* noop */ }
+    const el = findTarget(pendingTarget);
+    if (el) requestAnimationFrame(() => scrollToTarget(el));
+  }
+
+  // Si se llega con un hash en la URL, hacer scroll y limpiar la barra
+  if (location.hash) {
+    const el = findTarget(location.hash);
+    if (el) {
+      requestAnimationFrame(() => {
+        scrollToTarget(el);
+        cleanUrl();
+      });
+    }
+  }
+
+  const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+  document.querySelectorAll('a[href]').forEach((link) => {
+    const raw = link.getAttribute('href');
+    if (!raw || link.target === '_blank') return;
+    if (/^(https?:)?\/\//i.test(raw) || /^(mailto:|tel:)/i.test(raw)) return;
+
+    // Placeholders (href="#") y logo: evitar que aparezca "#" en la URL
+    if (raw === '#') {
+      link.addEventListener('click', (e) => {
         e.preventDefault();
-        const navHeight = navbar ? navbar.offsetHeight : 64;
-        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+        if (link.classList.contains('logo-group')) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+      return;
+    }
 
-        window.scrollTo({
-          top: targetPosition,
-          behavior: 'smooth'
+    // Ancla dentro de la misma página (href="#seccion")
+    if (raw.startsWith('#')) {
+      const target = findTarget(raw);
+      if (target) {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          scrollToTarget(target);
+          cleanUrl();
         });
       }
-    });
+      return;
+    }
+
+    // Enlace a otra página con ancla (href="pagina.html#seccion")
+    const match = raw.match(/^([^#?]*)#(.+)$/);
+    if (match) {
+      const page = match[1].split('/').pop() || currentPage;
+      const hash = '#' + match[2];
+      if (page === currentPage) {
+        const target = findTarget(hash);
+        if (target) {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            scrollToTarget(target);
+            cleanUrl();
+          });
+        }
+      } else {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          try { sessionStorage.setItem(PENDING_KEY, hash); } catch (err) { /* noop */ }
+          window.location.href = match[1] || page;
+        });
+      }
+    }
   });
 
   /* ═══════════════════════════════════════════════
