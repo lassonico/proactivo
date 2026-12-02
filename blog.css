@@ -117,28 +117,6 @@
       color: var(--color-electric-violet);
     }
 
-    .nav-links {
-      display: flex;
-      gap: var(--spacing-32);
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: var(--text-body-sm);
-      font-weight: var(--weight-medium);
-      color: var(--color-slate);
-      text-decoration: none;
-      transition: color var(--transition-base);
-    }
-
-    .nav-links a:hover {
-      color: var(--color-electric-violet);
-    }
-
-    .nav-links a.active {
-      color: var(--color-deep-indigo);
-    }
-
     /* ─── Hero ─── */
     .blog-hero {
       background: linear-gradient(135deg, var(--color-deep-indigo) 0%, var(--color-midnight-ink) 100%);
