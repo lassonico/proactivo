@@ -533,10 +533,6 @@
         grid-template-columns: 1fr;
       }
 
-      .nav-links {
-        display: none;
-      }
-
       .tool-tabs {
         justify-content: flex-start;
         overflow-x: auto;
